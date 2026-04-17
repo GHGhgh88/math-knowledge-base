@@ -1,0 +1,29 @@
+views:
+  - type: table
+    name: 表格筛选
+    groupBy:
+      property: tags
+      direction: ASC
+    order:
+      - file.name
+      - tags
+      - file.folder
+    sort:
+      - property: file.folder
+        direction: ASC
+    cardSize: 220
+    columnSize:
+      note.tags: 380
+  - type: list
+    name: 堆叠视图
+    order:
+      - file.name
+    markers: bullet
+    indentProperties: false
+  - type: cards
+    name: 卡片视图
+    groupBy:
+      property: tags
+      direction: ASC
+    imageAspectRatio: 0.75
+    cardSize: 160
