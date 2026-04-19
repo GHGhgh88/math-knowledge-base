@@ -57,39 +57,39 @@ p {
 }
 
 h1, h2, h3, h4, h5, h6 {
-  margin-top: 1.4em;
+  margin-top: 1.5em;
   margin-bottom: 0.5em;
 }
 
 // 4. 深色模式专属：多级彩色标题还原
-[saved-theme="dark"] {
+[saved-theme="dark"],[saved-theme="light"] {
   h1 {
     color: #FF0F00;
-    font-size: 1.5em;
+    font-size: 1.3em;
     font-weight: 600;
   }
   
   h2 {
     color: #DDA12E;
-    font-size: 1.3em;
+    font-size: 1.4em;
     font-weight: 600;
   }
   
   h3 {
     color: #47BCC2;
-    font-size: 1.2em;
+    font-size: 1.3em;
     font-weight: 600;
   }
   
   h4 {
     color: #C327D9;
-    font-size: 0.95em;
+    font-size: 1.1em;
     font-weight: 600;
   }
   
   h5 {
     color: #89E130;
-    font-size: 0.95em;
+    font-size: 1.1em;
     font-weight: 600;
     font-variant: small-caps; // 强制小型大写字母
   }
