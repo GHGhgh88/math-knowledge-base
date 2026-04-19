@@ -19,39 +19,31 @@ const config: QuartzConfig = {
     baseUrl: "新用户名.pages.dev",
     ignorePatterns: ["private", "templates", ".obsidian"],
     defaultDateType: "modified",
+    
+    // quartz.config.ts 的 theme 区域
     theme: {
       fontOrigin: "googleFonts",
-      cdnCaching: true,
       typography: {
-        header: "Schibsted Grotesk",
-        body: "Noto Serif SC", // 衬线体让数学公式排版更美观
-        code: "IBM Plex Mono",
+        header: "Noto Serif SC", // 推荐使用思源宋体作为学术标题
+        body: "Noto Sans SC",    // 思源黑体作为正文，清晰易读
+        code: "Fira Code",       // 优雅的等宽代码字体
       },
       colors: {
         lightMode: {
-          light: "#faf8f8",
-          lightgray: "#e5e5e5",
-          gray: "#b8b8b8",
-          darkgray: "#4e4e4e",
-          dark: "#2b2b2b",
-          secondary: "#FF82B2", // 修改：标题颜色改为你的粉色
-          tertiary: "#84a59d",  // 修改：双链链接色改为绿色
-          highlight: "rgba(255, 130, 178, 0.15)", // 这里的背景高亮也同步为粉色系
-          textHighlight: "#fff23688",
         },
         darkMode: {
-          light: "#161618",
-          lightgray: "#393639",
-          gray: "#646464",
-          darkgray: "#d4d4d4",
-          dark: "#ebebec",
-          secondary: "#FF82B2", // 修改：暗色模式下标题也保持粉色
-          tertiary: "#84a59d",  // 修改：暗色模式下双链链接色
-          highlight: "rgba(255, 130, 178, 0.15)",
-          textHighlight: "#b3aa0288",
+          light: "#161618",         // 深色背景保持不变
+          lightgray: "#393639",     // 边框和代码块背景
+          gray: "#646464",          // 关系图连线颜色
+          darkgray: "#d4d4d4",      // 正文默认颜色
+          dark: "#E5DEBF",          // 默认高亮文本
+          secondary: "#3BB073",     // ⬅️ 核心更改：你的主题绿 (控制目录高亮、大标题、普通双链)
+          tertiary: "#2e8b5b",      // ⬅️ 悬停色：稍微深一点的绿 (鼠标放上去的颜色)
+          highlight: "rgba(59, 176, 115, 0.15)", // ⬅️ 选中文本时的半透明绿背景
+          textHighlight: "rgba(59, 176, 115, 0.4)", // 文本强高亮背景
         },
       },
-    },
+    }
   },
   plugins: {
     transformers: [

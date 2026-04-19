@@ -1,3 +1,80 @@
 @use "./base.scss";
 
 // put your custom CSS here!
+/* ==========================================
+   核心主题定制：绿基调 + 粉色强调
+   ========================================== */
+
+// 1. 捍卫粉色：强制全局加粗文本为特定粉色
+strong {
+  color: #FF82B2 !important;
+  font-weight: 600;
+}
+
+// 2. 左侧目录 (Explorer) 深度定制
+// 让未选中的文件保持低调，鼠标悬停或选中时展示你的主题绿
+.explorer {
+  ul li a {
+    color: var(--darkgray); // 默认灰色
+    transition: color 0.2s ease;
+  }
+  
+  ul li a:hover {
+    color: #3BB073 !important; // 鼠标悬停变绿
+  }
+  
+  // 当前正在阅读的笔记，在左侧目录中强制高亮为主题绿
+  ul li a.internal.active {
+    color: #3BB073 !important; 
+    font-weight: 600;
+  }
+}
+
+// 3. 基础排版微调 (保持阅读舒适度)
+p {
+  margin-bottom: 0.5rem;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  margin-top: 1.5em;
+  margin-bottom: 0.5em;
+}
+
+// 4. 深色模式专属：多级彩色标题还原
+[saved-theme="dark"] {
+  h1 {
+    color: #FF0F00;
+    font-size: 1.35em;
+    font-weight: 600;
+  }
+  
+  h2 {
+    color: #DDA12E;
+    font-size: 1.25em;
+    font-weight: 600;
+  }
+  
+  h3 {
+    color: #47BCC2;
+    font-size: 1.1em;
+    font-weight: 600;
+  }
+  
+  h4 {
+    color: #C327D9;
+    font-size: 0.95em;
+    font-weight: 600;
+  }
+  
+  h5 {
+    color: #89E130;
+    font-size: 0.95em;
+    font-weight: 600;
+    font-variant: small-caps; // 强制小型大写字母
+  }
+  
+  h6 {
+    color: #F082B4;
+    font-weight: 600;
+  }
+}
