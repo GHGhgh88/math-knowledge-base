@@ -36,7 +36,7 @@ p {
 }
 
 h1, h2, h3, h4, h5, h6 {
-  margin-top: 1.5em;
+  margin-top: 1.4em;
   margin-bottom: 0.5em;
 }
 
@@ -44,19 +44,19 @@ h1, h2, h3, h4, h5, h6 {
 [saved-theme="dark"] {
   h1 {
     color: #FF0F00;
-    font-size: 1.35em;
+    font-size: 1.5em;
     font-weight: 600;
   }
   
   h2 {
     color: #DDA12E;
-    font-size: 1.25em;
+    font-size: 1.3em;
     font-weight: 600;
   }
   
   h3 {
     color: #47BCC2;
-    font-size: 1.1em;
+    font-size: 1.2em;
     font-weight: 600;
   }
   
@@ -77,4 +77,15 @@ h1, h2, h3, h4, h5, h6 {
     color: #F082B4;
     font-weight: 600;
   }
+}
+
+/* 强制 Callout 块保留源文件的换行符 */
+.callout-content {
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+/* 修复加上 pre-wrap 后可能导致段落间距过大的问题 */
+.callout-content p {
+  margin-top: 0;
+  margin-bottom: 0.5em;
 }
