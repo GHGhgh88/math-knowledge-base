@@ -5,7 +5,7 @@
 :root {
   /* 1. 解除内容宽度封印 */
   --page-width: 950px;       /* 正文区域的宽度 (默认通常只有 800px，调大让公式不局促) */
-  --sidebar-width: 320px;    /* 左右侧边栏的宽度 (默认偏窄，调大让目录不再挤在一起) */
+  --sidebar-width: 250px;    /* 左右侧边栏的宽度 (默认偏窄，调大让目录不再挤在一起) */
 }
 
 /* 2. 提升基础阅读字号与行距 */
@@ -16,7 +16,7 @@ body {
 
 /* 3. 解决 LaTeX 公式比例不协调问题 */
 .katex {
-  font-size: 1.15em;         /* 让所有数学公式比纯文本稍微大一圈，凸显学术感 */
+  font-size: 1em;         /* 让所有数学公式比纯文本稍微大一圈，凸显学术感 */
 }
 .katex-display {
   margin: 1.5em 0;           /* 给行间公式上下留出更宽裕的呼吸空间 */
@@ -58,14 +58,14 @@ p {
 
 h1, h2, h3, h4, h5, h6 {
   margin-top: 1em;
-  margin-bottom: 0.5em;
+  margin-bottom: 0em;
 }
 
 // 4. 深色模式专属：多级彩色标题还原
 [saved-theme="dark"],[saved-theme="light"] {
   h1 {
     color: #FF0F00;
-    font-size: 1.6em;
+    font-size: 1.4em;
     font-weight: 600;
   }
   
