@@ -30,8 +30,6 @@ const config: QuartzConfig = {
       },
       colors: {
         lightMode: {
-        },
-        darkMode: {
           light: "#161618",         // 深色背景保持不变
           lightgray: "#393639",     // 边框和代码块背景
           gray: "#646464",          // 关系图连线颜色
@@ -42,8 +40,19 @@ const config: QuartzConfig = {
           highlight: "rgba(59, 176, 115, 0.15)", // ⬅️ 选中文本时的半透明绿背景
           textHighlight: "rgba(59, 176, 115, 0.4)", // 文本强高亮背景
         },
+        /*darkMode: {
+          light: "#161618",         // 深色背景保持不变
+          lightgray: "#393639",     // 边框和代码块背景
+          gray: "#646464",          // 关系图连线颜色
+          darkgray: "#d4d4d4",      // 正文默认颜色
+          dark: "#E5DEBF",          // 默认高亮文本
+          secondary: "#3BB073",     // ⬅️ 核心更改：你的主题绿 (控制目录高亮、大标题、普通双链)
+          tertiary: "#2e8b5b",      // ⬅️ 悬停色：稍微深一点的绿 (鼠标放上去的颜色)
+          highlight: "rgba(59, 176, 115, 0.15)", // ⬅️ 选中文本时的半透明绿背景
+          textHighlight: "rgba(59, 176, 115, 0.4)", // 文本强高亮背景
+        },*/
       },
-    }
+    },
   },
   plugins: {
     transformers: [
