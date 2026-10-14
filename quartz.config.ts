@@ -16,8 +16,8 @@ const config: QuartzConfig = {
       provider: "plausible",
     },
     locale: "zh-CN", // 设置为中文
-    baseUrl: "新用户名.pages.dev",
-    ignorePatterns: ["private", "templates", ".obsidian"],
+    baseUrl: "math-knowledge-base.pages.dev",
+    ignorePatterns: ["private", "templates", ".obsidian", ".trash"],
     defaultDateType: "modified",
     
     // quartz.config.ts 的 theme 区域
