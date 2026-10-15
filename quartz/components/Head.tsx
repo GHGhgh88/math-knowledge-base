@@ -97,6 +97,9 @@ export default (() => {
             return resource
           }
         })}
+        {/* TikZJax: converts ```tikz blocks (pre[data-language=tikz]) into
+            <script type="text/tikz"> and lazily loads the TikZJax CDN bundle. */}
+        <script defer src={joinSegments(baseDir, "static/tikzjax-init.js")} />
       </head>
     )
   }
