@@ -1,0 +1,39 @@
+{
+	"nodes":[
+		{"id":"center","type":"text","text":"# 雅思阅读 · 题型与方法\n**顺序题** vs **乱序题**\n详细版：[[阅读题方法]]","x":620,"y":-520,"width":360,"height":140,"color":"7"},
+		{"id":"namematch","type":"text","text":"### 人名匹配\n- （特殊）按选项顺序出现，非题号\n- a 选项的人名最先出现\n- 打包人名扫读定位","x":480,"y":-1040,"width":320,"height":200,"color":"4"},
+		{"id":"seq","type":"text","text":"## 🟢 顺序题\n\n答案按题号顺序出现：第1题 → 第2题…\n\n✅ 按题号顺序逐题做，放心定位","x":80,"y":-1015,"width":300,"height":150,"color":"4"},
+		{"id":"single","type":"text","text":"### 单选\n- 本质 = TRUE 题（同义改写）\n- 用题干关键词定位\n- 别用选项定位（耗时易错）","x":-360,"y":-1040,"width":300,"height":200,"color":"4"},
+		{"id":"fill","type":"text","text":"### 填空\n- 顺序题，按题号定位\n- 预判词性：名词约 80%\n- 夹心饼干：空格前后词定位\n- 答案照抄原文原词","x":-360,"y":-1280,"width":300,"height":200,"color":"4"},
+		{"id":"heading","type":"text","text":"### Heading 主旨题\n- 考【本段核心思想】\n- 每段必有答案，不担心找不到\n- 段中找两点 / 中心句\n- 对比：段落匹配=细节找位置","x":-360,"y":-800,"width":300,"height":220,"color":"4"},
+		{"id":"rand","type":"text","text":"## 🟠 乱序题\n\n答案不按题号顺序出现","x":80,"y":-200,"width":300,"height":120,"color":"2"},
+		{"id":"parmatch","type":"text","text":"### 段落匹配 ⚠️ 最难\n- 考细节：这句话在哪一段出现\n- 不按顺序，自己找\n- NB：选项可重复使用\n- 对比：Heading=段核心思想","x":-360,"y":-370,"width":300,"height":210,"color":"2"},
+		{"id":"longmatch","type":"text","text":"### 长句匹配\n- 打包关键词回原文找\n- 找到原文再回看选项","x":-360,"y":-80,"width":300,"height":140,"color":"2"},
+		{"id":"featmatch","type":"text","text":"### 特征匹配\n\n- 例：只有中国有/只有日本有/都有\n- 乱序题，但多集中在一段\n- 先找特殊词，定位简单","x":480,"y":-210,"width":320,"height":170,"color":"2"},
+		{"id":"sentmatch","type":"text","text":"### 句子匹配\n- 忽略选项，题干关键词定位\n- 找到原文再回头配选项","x":480,"y":-800,"width":320,"height":160,"color":"4"},
+		{"id":"causal","type":"text","text":"## 因果题辨析\n\n原文：爱看书，因为能【提升】\n题：爱看书，因为能【拓宽视野】\n→ 拓宽视野 ≈ 提升 → 不是 FALSE\n\n题：因为它【不能】提升 → 完全相反 → FALSE","x":980,"y":-1080,"width":430,"height":245,"color":"3"},
+		{"id":"rule","type":"text","text":"## T/F/NG 判定规则\n\n- **TRUE**：原文明确同意题目所说\n- **FALSE**：原文明确驳斥（必须明确驳斥）\n- **NOT GIVEN**：没同意也没驳斥 = 未提及\n\n🚫 不要推断！没有明确驳斥或同意 → NG","x":980,"y":-1575,"width":430,"height":200,"color":"3"},
+		{"id":"false2","type":"text","text":"## FALSE 的两大类错误\n\n① 直接否定：原文直接否定题目说法\n② 逻辑关系混乱：因果倒置 / 条件弄混\n\n例：题「小明爱吃苹果」，原文「爱吃香蕉」\n→ NG（没说他不爱吃苹果 = 无驳斥）","x":980,"y":-1330,"width":430,"height":215,"color":"3"},
+		{"id":"goal","type":"text","text":"## 目标与要求\n\n现在阅读约 6~6.5 分\n总分 7 → 阅读考前平均 8 分（最低 7.5）\n（口语、写作难到 7，要靠阅读拉）\n\n📈 每天翻译越多越好（一天 3 篇）\n📚 高级表达每句都要搞清\n🔤 专有名词：认识即可，不用死背","x":1120,"y":-425,"width":430,"height":300,"color":"6"},
+		{"id":"flow","type":"text","text":"## 每日做题流程\n\n① 明天先做一套题\n② 分析错题 + 不确定的题\n③ 全文翻译，卡壳处直接丢给 AI\n④ 下一篇先解决上一篇的问题\n⑤ 生词 / 高级表达全部积累\n\n段落匹配 / Heading 做不动 → 先翻译再分析","x":1120,"y":-745,"width":430,"height":290,"color":"5"},
+		{"id":"tfng","type":"text","text":"### 判断 T/F/NG\n- TRUE：明确同意\n- FALSE：明确驳斥\n- NG：未提及（禁推断）","x":480,"y":-1265,"width":320,"height":185,"color":"4"}
+	],
+	"edges":[
+		{"id":"e1","fromNode":"center","fromSide":"left","toNode":"seq","toSide":"bottom","label":"顺序题"},
+		{"id":"e2","fromNode":"center","fromSide":"left","toNode":"rand","toSide":"top","label":"乱序题"},
+		{"id":"e3","fromNode":"seq","fromSide":"left","toNode":"fill","toSide":"right"},
+		{"id":"e4","fromNode":"seq","fromSide":"left","toNode":"single","toSide":"right"},
+		{"id":"e5","fromNode":"seq","fromSide":"left","toNode":"heading","toSide":"right"},
+		{"id":"e6","fromNode":"seq","fromSide":"right","toNode":"sentmatch","toSide":"left"},
+		{"id":"e7","fromNode":"seq","fromSide":"right","toNode":"namematch","toSide":"left"},
+		{"id":"e8","fromNode":"seq","fromSide":"right","toNode":"tfng","toSide":"left"},
+		{"id":"e9","fromNode":"rand","fromSide":"left","toNode":"parmatch","toSide":"right"},
+		{"id":"e10","fromNode":"rand","fromSide":"left","toNode":"longmatch","toSide":"right"},
+		{"id":"e11","fromNode":"rand","fromSide":"right","toNode":"featmatch","toSide":"left"},
+		{"id":"e12","fromNode":"tfng","fromSide":"right","toNode":"rule","toSide":"left","label":"判定规则"},
+		{"id":"e13","fromNode":"rule","fromSide":"bottom","toNode":"false2","toSide":"top"},
+		{"id":"e14","fromNode":"false2","fromSide":"bottom","toNode":"causal","toSide":"top"},
+		{"id":"e15","fromNode":"center","fromSide":"right","toNode":"flow","toSide":"left","label":"每日流程"},
+		{"id":"e16","fromNode":"center","fromSide":"right","toNode":"goal","toSide":"left","label":"目标"}
+	]
+}
