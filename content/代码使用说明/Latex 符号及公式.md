@@ -218,6 +218,7 @@ sgn\;x = \begin{cases}
 \end{cases}
 \quad (符号函数)
 $$
+
 $$
 \begin{aligned}
 &\biggl.
@@ -228,23 +229,30 @@ x + y = 5& \\
 \biggr\} \quad \text{二元一次方程组}
 \end{aligned}
 $$
+
 ### 对齐
 奇数位“&”所在代码块向左对齐；
 偶数位“&”所在代码块向右对齐.
-$$\begin{array}{rcl}  % 分别左对齐和右对齐
+
+$$
+\begin{array}{rcl}  % 分别左对齐和右对齐
 11 & 11 & 11\\
 2222 & 2222 & 2222\\
 333333 & 333333 & 333333
-\end{array}$$
+\end{array}
+$$
 
 ### 表格（分布列）
-$$% 使用 array 环境排版分布列
+
+$$
+% 使用 array 环境排版分布列
 X \sim \begin{array}{c|ccccc}
     X      & x_1   & x_2   & \cdots & x_n   \\
     \hline
     P(X=X) & p_1   & p_2   & \cdots & p_n
 \end{array}
 $$
+
 -    `{c|ccccc}`：这定义了表格的“蓝图”。
 	`c` 表示该列内容**居中对齐** (`l`左对齐，`r`右对齐)。
 	`|` 表示在此处画一条**竖线**。
