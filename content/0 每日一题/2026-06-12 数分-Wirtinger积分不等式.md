@@ -55,7 +55,6 @@ $$
 =\int_{0}^{\pi}[f(x)]^{2}\,\mathrm{d}x,
 $$
 不等式得证。等号成立当且仅当对所有 $n\geqslant 2$ 有 $b_n=0$，即 $f(x)=A\sin x$。代入边界条件 $f(0)=f(\pi)=0$ 自动满足，故等号成立条件为 $f(x)=c\sin x\;(c\in\mathbb{R})$。
-
 $\textcolor{yellow}{\blacksquare}$
 
 ## 典型规律与思考方向
