@@ -1,111 +1,140 @@
 @use "./base.scss";
 
 // put your custom CSS here!
-/* 全局空间与比例调优 (对齐 Obsidian 体验)*/
+/* ==========================================================
+   数学知识库 · 站点样式
+   对齐源：Obsidian + Minimal 主题
+     .obsidian/appearance.json  -> accentColor #3bb073, baseFontSize 18
+     .obsidian/themes/Minimal/theme.css -> 标题字号/字重/配色
+   ========================================================== */
+
 :root {
-  /* 1. 解除内容宽度封印 */
-  --page-width: 950px;       /* 正文区域的宽度 (默认通常只有 800px，调大让公式不局促) */
-  --sidebar-width: 250px;    /* 左右侧边栏的宽度 (默认偏窄，调大让目录不再挤在一起) */
+  /* 内容宽度：让长公式不局促 */
+  --page-width: 950px;
+  --sidebar-width: 250px;
+
+  /* Minimal 主题标题色板（浅色模式） */
+  --hd-red: #d04255;
+  --hd-orange: #d5763f;
+  --hd-yellow: #e5b567;
+  --hd-green: #a8c373;
+  --hd-blue: #6c99bb;
+  --hd-purple: #9e86c8;
 }
 
-/* 2. 提升基础阅读字号与行距 */
+[saved-theme="dark"] {
+  /* Minimal 主题标题色板（深色模式） */
+  --hd-red: #e16d76;
+  --hd-orange: #d19a66;
+  --hd-yellow: #cec167;
+  --hd-green: #98c379;
+  --hd-blue: #62afef;
+  --hd-purple: #c678de;
+}
+
+/* 1. 基础字形（Obsidian baseFontSize = 18） */
 body {
-  font-size: 16px;         /* 调大基础字号，让眼睛更舒服 */
-  line-height: 1.5;         /* 拉开行距，避免文字和上下的公式打架 */
+  font-size: 18px;
+  line-height: 1.6;
 }
 
-/* 3. 解决 LaTeX 公式比例不协调问题 */
+/* 2. LaTeX 公式 */
 .katex {
-  font-size: 1em;         /* 让所有数学公式比纯文本稍微大一圈，凸显学术感 */
+  font-size: 1em;
 }
 .katex-display {
-  margin: 1.5em 0;           /* 给行间公式上下留出更宽裕的呼吸空间 */
+  margin: 1.2em 0;
 }
 
-/* ==========================================
-   核心主题定制：绿基调 + 粉色强调
-   ========================================== */
+/* ----------------------------------------------------------
+   3. 标题：对齐 Minimal 主题
+      层级映射：页面标题 h1 = 文件名；
+      正文源文件的 # 会渲染成 h2，以此类推。
+   ---------------------------------------------------------- */
+.page article > h1 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--dark);
+  margin-top: 0;
+  margin-bottom: 1em;
+}
 
-// 1. 捍卫粉色：强制全局加粗文本为特定粉色
+h2, h3, h4, h5, h6 {
+  font-weight: revert;
+  margin-top: 1.4em;
+  margin-bottom: 0.6em;
+  line-height: 1.35;
+}
+
+/* 正文 h2（源文件 #）—— Minimal 的 orange */
+h2 {
+  font-size: 1.05em;
+  font-weight: 600;
+  color: var(--hd-orange);
+}
+
+/* 正文 h3（源文件 ##）—— Minimal 的 yellow */
+h3 {
+  font-size: 1em;
+  font-weight: 500;
+  color: var(--hd-yellow);
+}
+
+/* 正文 h4（源文件 ###，即定义/定理/例）—— Minimal 的 green */
+h4 {
+  font-size: 0.9em;
+  font-weight: 500;
+  color: var(--hd-green);
+}
+
+/* 正文 h5（源文件 ####，即证明/解答）—— Minimal 的 blue + 小型大写 */
+h5 {
+  font-size: 0.85em;
+  font-weight: 500;
+  color: var(--hd-blue);
+  font-variant: small-caps;
+}
+
+h6 {
+  font-size: 0.85em;
+  font-weight: 400;
+  color: var(--hd-purple);
+  font-variant: small-caps;
+}
+
+/* 4. 加粗：沿用正文信号色（粉色强调由笔记内 \textcolor 承担） */
 strong {
-  color: #FF82B2 !important;
+  color: var(--dark);
   font-weight: 600;
 }
 
-// 2. 左侧目录 (Explorer) 深度定制
-// 让未选中的文件保持低调，鼠标悬停或选中时展示你的主题绿
+/* 5. 左侧目录 */
 .explorer {
   ul li a {
-    color: var(--darkgray); // 默认灰色
+    color: var(--darkgray);
     transition: color 0.2s ease;
   }
-  
+
   ul li a:hover {
-    color: #3BB073 !important; // 鼠标悬停变绿
+    color: var(--secondary) !important;
   }
-  
-  // 当前正在阅读的笔记，在左侧目录中强制高亮为主题绿
+
   ul li a.internal.active {
-    color: #3BB073 !important; 
+    color: var(--secondary) !important;
     font-weight: 600;
   }
 }
 
-// 3. 基础排版微调 (保持阅读舒适度)
+/* 6. 段落 */
 p {
   margin-bottom: 0.5rem;
 }
 
-h1, h2, h3, h4, h5, h6 {
-  margin-top: 1em;
-  margin-bottom: 0em;
-}
-
-// 4. 深色模式专属：多级彩色标题还原
-[saved-theme="dark"],[saved-theme="light"] {
-  h1 {
-    color: #FF0F00;
-    font-size: 1.4em;
-    font-weight: 600;
-  }
-  
-  h2 {
-    color: #DDA12E;
-    font-size: 1.4em;
-    font-weight: 600;
-  }
-  
-  h3 {
-    color: #47BCC2;
-    font-size: 1.3em;
-    font-weight: 600;
-  }
-  
-  h4 {
-    color: #C327D9;
-    font-size: 1.1em;
-    font-weight: 600;
-  }
-  
-  h5 {
-    color: #89E130;
-    font-size: 1.1em;
-    font-weight: 600;
-    font-variant: small-caps; // 强制小型大写字母
-  }
-  
-  h6 {
-    color: #F082B4;
-    font-weight: 600;
-  }
-}
-
-/* 强制 Callout 块保留源文件的换行符 */
+/* 7. Callout 块保留源文件换行 */
 .callout-content {
   white-space: pre-wrap;
   word-break: break-word;
 }
-/* 修复加上 pre-wrap 后可能导致段落间距过大的问题 */
 .callout-content p {
   margin-top: 0;
   margin-bottom: 0.5em;

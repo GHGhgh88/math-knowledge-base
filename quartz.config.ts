@@ -16,13 +16,20 @@ const config: QuartzConfig = {
       provider: "plausible",
     },
     locale: "zh-CN", // 设置为中文
-    baseUrl: "math-knowledge-base.pages.dev",
-    ignorePatterns: ["private", "templates", ".obsidian", ".trash"],
+    baseUrl: "math-knowledge-base.xiaolvyoudiancai.workers.dev",
+    ignorePatterns: [
+      "private",
+      "templates",
+      ".obsidian",
+      ".trash",
+      "图形演示文件", // Excalidraw 绘图数据，网页无法渲染，整目录排除
+    ],
     defaultDateType: "modified",
     
     // quartz.config.ts 的 theme 区域
     theme: {
       fontOrigin: "googleFonts",
+      cdnCaching: true, // 字体从 CDN 直连，不在构建期下载（本地构建也能跑通）
       typography: {
         header: "Noto Serif SC", // 推荐使用思源宋体作为学术标题
         body: "Noto Sans SC",    // 思源黑体作为正文，清晰易读
