@@ -23,6 +23,8 @@ const config: QuartzConfig = {
       ".obsidian",
       ".trash",
       "图形演示文件", // Excalidraw 绘图数据，网页无法渲染，整目录排除
+      "0 每日一题/试卷", // 真题扫描 PDF：体积大、耗流量，且有版权风险
+      "0 每日一题/_scripts", // 内部脚本，不属于笔记
     ],
     defaultDateType: "modified",
     
