@@ -1,17 +1,76 @@
-# Quartz v4
+# 数学知识库 · Mathematics Knowledge Base
 
-> “[One] who works with the door open gets all kinds of interruptions, but [they] also occasionally gets clues as to what the world is and what might be important.” — Richard Hamming
+一套用 [Obsidian](https://obsidian.md/) 整理的大学数学笔记，从数学分析、高等代数一路记到图论、数论，
+共 **870 篇** Markdown，全部带 LaTeX 公式、定义/定理标签和课程索引。
 
-Quartz is a set of tools that helps you publish your [digital garden](https://jzhao.xyz/posts/networked-thought) and notes as a website for free.
+**在线阅读**：https://math-knowledge-base.xiaolvyoudiancai.workers.dev
+**打包下载**：见下文「下载」一节
 
-🔗 Read the documentation and get started: https://quartz.jzhao.xyz/
+---
 
-[Join the Discord Community](https://discord.gg/cRFFHYye7t)
+## 这是什么
 
-## Sponsors
+三年数学专业课的完整学习痕迹：每门课都有总目录与章节目录，每篇笔记里定义、定理、例题分开标注，
+章节末附「代表习题」与「章节习题」。笔记之间用双链互引，可以在 Obsidian 里直接看关系图谱。
 
-<p align="center">
-  <a href="https://github.com/sponsors/jackyzha0">
-    <img src="https://cdn.jsdelivr.net/gh/jackyzha0/jackyzha0/sponsorkit/sponsors.svg" />
-  </a>
-</p>
+覆盖 18 门课程：
+
+| 课程 | 篇数 | 课程 | 篇数 |
+|---|---:|---|---:|
+| 1 数学分析 | 108 | 9 拓扑学 | 45 |
+| 2 解析几何 | 7 | 10 运筹学 | 41 |
+| 2 高等代数 | 42 | 11 实变函数与泛函分析 | 54 |
+| 3 概率论 | 19 | 12 数学物理方程 | 28 |
+| 4 数理统计 | 57 | 13 随机过程 | 32 |
+| 5 近世代数 | 27 | 14 多元统计分析 | 63 |
+| 6 组合数学 | 25 | 15 普通物理学 | 129 |
+| 7 复变函数 | 36 | 16 图论 | 52 |
+| 8 数值分析 | 49 | 17 数论 | 55 |
+
+此外还有：
+
+- `0 每日一题/` —— 按周更新的每日一题，每题一个完整解答
+- `图形演示文件/` —— Excalidraw 手绘草图与流程图源文件
+
+## 下载
+
+两种方式，内容相同（**都不含** Obsidian 回收站、插件缓存和试卷 PDF，不会混进没用的东西）：
+
+1. **百度网盘**（国内直连，推荐）：<https://pan.baidu.com/s/5XtxNloorpbTMUV45fWoClg>
+2. **GitHub Release**：到 [Releases](https://github.com/GHGhgh88/math-knowledge-base/releases) 下载 `math-knowledge-base-YYYY-MM-DD.zip`
+
+解压后直接得到一个文件夹，用 Obsidian「打开文件夹作为仓库」即可使用。
+不装 Obsidian 也能读：任何 Markdown 编辑器都能打开，公式是标准 LaTeX。
+
+## 怎么读
+
+- **先看 `index.md`**：参考书目（每门课用的教材版本）+ 快捷键 + 使用说明
+- 每门课目录下找 `XX 课程.md` 总目录，里面是该课程的章节索引与定义/定理索引
+- 笔记里的绿色字体是双链，网页上点一下就能跳；本地 Obsidian 里按 `Ctrl+点击` 开新标签
+- 想看清知识结构，用 `Ctrl+G` 打开关系图谱
+
+## 关于标签
+
+笔记头部的 `tags:` 用的是统一的几个：
+
+- `核心` —— 该课程的主干知识
+- `def` / `thm` / `ex` —— 定义 / 定理 / 例题
+
+## 版权与使用
+
+个人学习笔记，按 **CC BY-NC-SA 4.0**（署名-非商业性使用-相同方式共享）分享：
+转载或二次整理请注明出处；商用请先联系。
+
+教材名与出版社信息仅用于标注知识来源，属学术引用，版权归各出版社所有。
+笔记内容若有错误，欢迎提 Issue 指正。
+
+## 仓库结构
+
+```
+quartz/          Quartz v4 站点生成器
+quartz.config.ts 站点配置（含内容排除规则）
+content/         笔记正文（指向本地库的 junction，仓库里是实际文件）
+```
+
+本仓库用 Quartz 构建静态站点，部署在 Cloudflare Workers。
+本 README 同时是知识库的开源说明页。
