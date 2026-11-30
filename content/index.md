@@ -54,39 +54,11 @@ tags:
 - **Excalidraw**：画草图、思维导图
 - **Minimal + Style Settings**：字体、行宽、配色等格式样式
 
-## 四、发布与下载
-- **在线阅读**：<https://math-knowledge-base.xiaolvyoudiancai.workers.dev>（国内需梯子；直连域名在建）
-- **一键下载**（含全部笔记，不含回收站、插件缓存、试卷 PDF）：
-  - 百度网盘：<https://pan.baidu.com/s/5XtxNloorpbTMUV45fWoClg>
-  - GitHub Releases：<https://github.com/GHGhgh88/math-knowledge-base/releases>
-- 解压即得一个文件夹，用 Obsidian「打开文件夹作为仓库」就能直接读。**本库已开源**，CC BY-NC-SA 4.0。
-
-## 五、一键下载
-
-<a class="download-btn" href="resources/math-knowledge-base.zip" download
-   style="display:inline-block;padding:10px 22px;background:#2f6f4e;color:#fff;
-          border-radius:6px;text-decoration:none;font-weight:600">
-  下载完整知识库（.zip）
-</a>
-
-- 内容：886 篇 Markdown + 图床文件，共约 3.4 MB；**不含**回收站、插件缓存、试卷 PDF
-- 解压后是一个文件夹，用 Obsidian「打开文件夹作为仓库」即可阅读
-- 备用下载：百度网盘 <https://pan.baidu.com/s/5XtxNloorpbTMUV45fWoClg>
-  ｜ GitHub Releases <https://github.com/GHGhgh88/math-knowledge-base/releases>
-- 授权：CC BY-NC-SA 4.0（署名 · 非商业 · 相同方式共享）
-
-
-
-
-
-
-
-
-
-
-
-
-
+## 四、发布到网页
+- 本地 `quartz-biz` 仓库跑构建 → 推到 GitHub → Cloudflare 自动发布：
+  **https://math-knowledge-base.xiaolvyoudiancai.workers.dev**
+- 这个地址在国内**需要梯子**；国内可直连的域名还在建设当中……
+- 源码与打包下载见 GitHub 仓库：<https://github.com/GHGhgh88/math-knowledge-base>
 
 
 
